@@ -64,7 +64,7 @@
                 </div>
                 <div>
                     <h1 class="text-xl font-extrabold bg-gradient-to-r from-white via-slate-200 to-brand-400 bg-clip-text text-transparent">
-                        Music Flashcards 
+                        Music Flashcards
                     </h1>
                     <p class="text-xs text-slate-400">Study Songs of your choice for Music 1A03/1AA3</p>
                 </div>
@@ -348,6 +348,33 @@
 
     <script>
         const CIRCLE_CIRCUMFERENCE = 263.89;
+
+        const DEFAULT_SAMPLES = [
+            {
+                id: 'sample-1',
+                title: 'Sample Study Piece 1',
+                artist: 'Composer / Artist A',
+                subject: 'Add lyrics, form, or historical context for quiz questions.',
+                genre: 'Classical / Study',
+                notes: 'Add an audio URL or upload a local file in Tracks & Metadata to enable playback.',
+                url: '',
+                isLocal: false,
+                isSample: true,
+                enabled: true
+            },
+            {
+                id: 'sample-2',
+                title: 'Sample Study Piece 2',
+                artist: 'Composer / Artist B',
+                subject: 'Add key musical motifs, instrumentation, or lyrical themes.',
+                genre: 'Pop / Jazz',
+                notes: 'Add an audio URL or upload a local file in Tracks & Metadata to enable playback.',
+                url: '',
+                isLocal: false,
+                isSample: true,
+                enabled: true
+            }
+        ];
 
         const AppState = {
             tracks: [],
